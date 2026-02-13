@@ -1,0 +1,22 @@
+# Configuração local (contém caminhos da sua máquina)
+config.ini
+
+# Outputs gerados pelos scripts
+*.xlsx
+!dados/**/*.xlsx
+!dados/**/*.xls
+fred_data/
+*.csv
+!dados/**/*.csv
+*.html
+*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db

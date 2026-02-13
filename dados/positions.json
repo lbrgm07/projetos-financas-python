@@ -1,0 +1,74 @@
+{
+  "DI1N25": {
+    "contract_type": "DI1",
+    "maturity": "2025-07-01",
+    "qty": 53,
+    "last_pu": 99952.6811
+  },
+  "DI1F26": {
+    "contract_type": "DI1",
+    "maturity": "2026-01-01",
+    "qty": 27,
+    "last_pu": 100212.939
+  },
+  "OC1N25": {
+    "contract_type": "OC1",
+    "maturity": "2025-07-01",
+    "qty": 80,
+    "last_pu": 99927.84
+  },
+  "OC1F26": {
+    "contract_type": "OC1",
+    "maturity": "2026-01-01",
+    "qty": -40,
+    "last_pu": 99764.9647
+  },
+  "DAPF26": {
+    "contract_type": "DAP",
+    "maturity": "2026-01-01",
+    "qty": 79,
+    "last_pu": 100101.6976
+  },
+  "DAPN26": {
+    "contract_type": "DAP",
+    "maturity": "2026-07-01",
+    "qty": -45,
+    "last_pu": 100181.2823
+  },
+  "DDIN25": {
+    "contract_type": "DDI",
+    "maturity": "2025-07-01",
+    "qty": 42,
+    "last_pu": 97479.5991
+  },
+  "DDIF26": {
+    "contract_type": "DDI",
+    "maturity": "2026-01-01",
+    "qty": 10,
+    "last_pu": 95026.7258
+  },
+  "DCON25": {
+    "contract_type": "DCO",
+    "maturity": "2025-07-01",
+    "qty": 90,
+    "last_pu": 97467.3463
+  },
+  "DCOF26": {
+    "contract_type": "DCO",
+    "maturity": "2026-01-01",
+    "qty": -45,
+    "last_pu": 95083.983
+  },
+  "IAPN25": {
+    "contract_type": "IAP",
+    "maturity": "2025-07-01",
+    "qty": 10,
+    "last_pu": 7200.0
+  },
+  "IAPF26": {
+    "contract_type": "IAP",
+    "maturity": "2026-01-01",
+    "qty": -5,
+    "last_pu": 7350.0
+  }
+}

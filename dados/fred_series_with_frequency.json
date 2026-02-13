@@ -1,0 +1,440 @@
+{
+  "GDP Growth (Real & Nominal)": [
+    {
+      "code": "A191RL1Q225SBEA",
+      "frequency": "q"
+    },
+    {
+      "code": "GDP",
+      "frequency": "q"
+    }
+  ],
+  "Consumer Price Index (CPI)": [
+    {
+      "code": "CPIAUCSL",
+      "frequency": "m"
+    }
+  ],
+  "Core Inflation (Core CPI / Core PCE)": [
+    {
+      "code": "CPILFESL",
+      "frequency": "m"
+    },
+    {
+      "code": "PCEPILFE",
+      "frequency": "m"
+    }
+  ],
+  "Producer Price Index (PPI)": [
+    {
+      "code": "PPIACO",
+      "frequency": "m"
+    }
+  ],
+  "Unemployment Rate": [
+    {
+      "code": "UNRATE",
+      "frequency": "m"
+    }
+  ],
+  "Nonfarm Payrolls (NFP)": [
+    {
+      "code": "PAYEMS",
+      "frequency": "m"
+    }
+  ],
+  "Initial Jobless Claims": [
+    {
+      "code": "ICSA",
+      "frequency": "w"
+    }
+  ],
+  "Labor Force Participation Rate": [
+    {
+      "code": "CIVPART",
+      "frequency": "m"
+    }
+  ],
+  "Retail Sales": [
+    {
+      "code": "RSAFS",
+      "frequency": "m"
+    }
+  ],
+  "Industrial Production: Manufacturing (NAICS)": [
+    {
+      "code": "IPMAN",
+      "frequency": "m"
+    }
+  ],
+  "Industrial Production": [
+    {
+      "code": "INDPRO",
+      "frequency": "m"
+    }
+  ],
+  "Capacity Utilization": [
+    {
+      "code": "TCU",
+      "frequency": "m"
+    }
+  ],
+  "Housing Starts & Building Permits": [
+    {
+      "code": "HOUST",
+      "frequency": "m"
+    },
+    {
+      "code": "PERMIT",
+      "frequency": "m"
+    }
+  ],
+  "Existing & New Home Sales": [
+    {
+      "code": "EXHOSLUSM495S",
+      "frequency": "m"
+    },
+    {
+      "code": "HSN1F",
+      "frequency": "m"
+    }
+  ],
+  "Consumer Confidence Index (CCI)": [
+    {
+      "code": "USACSCICP02STSAM",
+      "frequency": "m"
+    }
+  ],
+  "University of Michigan Consumer Sentiment": [
+    {
+      "code": "UMCSENT",
+      "frequency": "m"
+    }
+  ],
+  "Treasury Yield Curve (2Y–10Y Spread)": [
+    {
+      "code": "T10Y2Y",
+      "frequency": "d"
+    }
+  ],
+  "Corporate Credit Spreads": [
+    {
+      "code": "BAMLC0A0CM",
+      "frequency": "d"
+    }
+  ],
+  "Equity Index Levels (S&P 500, Dow, Nasdaq)": [
+    {
+      "code": "SP500",
+      "frequency": "d"
+    }
+  ],
+  "VIX (Volatility Index)": [
+    {
+      "code": "VIXCLS",
+      "frequency": "d"
+    }
+  ],
+  "Dollar Index (DXY)": [
+    {
+      "code": "DTWEXBGS",
+      "frequency": "d"
+    }
+  ],
+  "Balance of Trade": [
+    {
+      "code": "BOPGSTB",
+      "frequency": "m"
+    }
+  ],
+  "Federal Reserve Policy Rate & Guidance": [
+    {
+      "code": "DFEDTARU",
+      "frequency": "d"
+    }
+  ],
+  "M2 Money Supply": [
+    {
+      "code": "M2SL",
+      "frequency": "m"
+    }
+  ],
+  "Real Personal Consumption Expenditures (PCE)": [
+    {
+      "code": "PCEC96",
+      "frequency": "m"
+    }
+  ],
+  "Core PCE Price Index": [
+    {
+      "code": "PCEPILFE",
+      "frequency": "m"
+    }
+  ],
+  "Durable Goods Orders": [
+    {
+      "code": "DGORDER",
+      "frequency": "m"
+    }
+  ],
+  "Factory Orders": [
+    {
+      "code": "UMTMNO",
+      "frequency": "m"
+    }
+  ],
+  "Business Inventories": [
+    {
+      "code": "BUSINV",
+      "frequency": "m"
+    }
+  ],
+  "Chicago Fed National Activity Index (CFNAI)": [
+    {
+      "code": "CFNAI",
+      "frequency": "m"
+    }
+  ],
+  "Bank Loan Growth": [
+    {
+      "code": "TOTCI",
+      "frequency": "w"
+    }
+  ],
+  "High-Yield Bond Spreads": [
+    {
+      "code": "BAMLH0A0HYM2",
+      "frequency": "d"
+    }
+  ],
+  "Commercial Paper Rates": [
+    {
+      "code": "CPN3M",
+      "frequency": "d"
+    }
+  ],
+  "LIBOR / SOFR Rates": [
+    {
+      "code": "SOFR",
+      "frequency": "d"
+    }
+  ],
+  "TED Spread": [
+    {
+      "code": "TEDRATE",
+      "frequency": "d"
+    }
+  ],
+  "Foreign Exchange Reserves": [
+    {
+      "code": "TREAST",
+      "frequency": "m"
+    }
+  ],
+  "Current Account Balance": [
+    {
+      "code": "IEABC",
+      "frequency": "q"
+    }
+  ],
+  "Oil Prices (WTI, Brent)": [
+    {
+      "code": "DCOILWTICO",
+      "frequency": "d"
+    },
+    {
+      "code": "DCOILBRENTEU",
+      "frequency": "d"
+    }
+  ],
+  "Gold Prices": [
+    {
+      "code": "IQ12260",
+      "frequency": "d"
+    }
+  ],
+  "Natural Gas Prices": [
+    {
+      "code": "MHHNGSP",
+      "frequency": "m"
+    }
+  ],
+  "OECD Composite Leading Indicators": [
+    {
+      "code": "OECDLOLITONOSTSAM",
+      "frequency": "m"
+    }
+  ],
+  "Real Effective Exchange Rate (REER)": [
+    {
+      "code": "RBUSBIS",
+      "frequency": "q"
+    }
+  ],
+  "Public Debt-to-GDP Ratio": [
+    {
+      "code": "GFDEGDQ188S",
+      "frequency": "q"
+    }
+  ],
+  "Government Budget Balance": [
+    {
+      "code": "FYFSD",
+      "frequency": "a"
+    }
+  ],
+  "Federal Deficit": [
+    {
+      "code": "FYFSD",
+      "frequency": "a"
+    }
+  ],
+  "Interest Payments on Debt": [
+    {
+      "code": "A091RC1Q027SBEA",
+      "frequency": "q"
+    }
+  ],
+  "Median Household Income": [
+    {
+      "code": "MEHOINUSA672N",
+      "frequency": "a"
+    }
+  ],
+  "Estimated Percent of People of All Ages in Poverty for United States": [
+    {
+      "code": "PPAAUS00000A156NCEN",
+      "frequency": "a"
+    }
+  ],
+  "Gini Coefficient": [
+    {
+      "code": "SIPOVGINIUSA",
+      "frequency": "a"
+    }
+  ],
+  "Life Expectancy": [
+    {
+      "code": "SPDYNLE00INUSA",
+      "frequency": "a"
+    }
+  ],
+  "Labor Productivity": [
+    {
+      "code": "OPHNFB",
+      "frequency": "q"
+    }
+  ],
+  "Unit Labor Costs": [
+    {
+      "code": "ULCNFB",
+      "frequency": "q"
+    }
+  ],
+  "Commodity Price Index (CRB Index)": [
+    {
+      "code": "PALLFNFINDEXM",
+      "frequency": "m"
+    }
+  ],
+  "Agricultural Price Index": [
+    {
+      "code": "PFOODINDEXM",
+      "frequency": "m"
+    }
+  ],
+  "Capital Flows (Net Inflows/Outflows) – U.S.": [
+    {
+      "code": "IEAA",
+      "frequency": "q"
+    },
+    {
+      "code": "IEAI",
+      "frequency": "q"
+    }
+  ],
+  "Foreign Exchange Reserves (U.S.)": [
+    {
+      "code": "BOGZ1FL313011005Q",
+      "frequency": "q"
+    }
+  ],
+  "Average Hourly Earnings": [
+    {
+      "code": "CES0500000003",
+      "frequency": "m"
+    }
+  ],
+  "Job Openings - Jolts": [
+    {
+      "code": "JTSJOL",
+      "frequency": "m"
+    }
+  ],
+  "5-Year Treasury Constant Maturity Minus Federal Funds Rate": [
+    {
+      "code": "T5YFF",
+      "frequency": "d"
+    }
+  ],
+  "Layoffs and Discharges: Total Nonfarm": [
+    {
+      "code": "JTSLDL",
+      "frequency": "m"
+    }
+  ],
+  "Quits: Total Nonfarm": [
+    {
+      "code": "JTSQUL",
+      "frequency": "m"
+    }
+  ],
+  "Hires: Total Nonfarm": [
+    {
+      "code": "JTSHIL",
+      "frequency": "m"
+    }
+  ],
+  "Average Annual Hours Worked by Persons Engaged for United States": [
+    {
+      "code": "AVHWPEUSA065NRUG",
+      "frequency": "a"
+    }
+  ],
+  "Hours worked by full-time and part-time employees": [
+    {
+      "code": "B4701C0A222NBEA",
+      "frequency": "q"
+    }
+  ],
+  "5-Year Breakeven Inflation Rate": [
+    {
+      "code": "T5YIE",
+      "frequency": "d"
+    }
+  ],
+  "10-Year Breakeven Inflation Rate": [
+    {
+      "code": "T10YIE",
+      "frequency": "d"
+    }
+  ],
+  "30-year Breakeven Inflation Rate": [
+    {
+      "code": "T30YIEM",
+      "frequency": "d"
+    }
+  ],
+  "Real Gross Domestic Product": [
+    {
+      "code": "GDPC1",
+      "frequency": "q"
+    }
+  ],
+  "Real Potential Gross Domestic Product": [
+    {
+      "code": "GDPPOT",
+      "frequency": "q"
+    }
+  ]
+}
